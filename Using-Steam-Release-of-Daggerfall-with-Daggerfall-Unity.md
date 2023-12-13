@@ -1,6 +1,6 @@
 The Steam release of Daggerfall has been updated and is now compatible with Daggerfall Unity “out of the box”. This is great news for Daggerfall players of all preferences. Not only is the classic release on Steam now patched for a better experience, it’s a free and convenient way to get the game files needed to run Daggerfall Unity.
 
-These steps are for Windows only but you can adapt to another platform. You’ll just need to copy over the files installed by Steam to your platform of choice after step 1. Alternatively use the [DaggerfallGameFiles](https://forums.dfworkshop.net/viewtopic.php?f=5&t=2360&p=27538#p27538) method for a curated copy of game files compatible on all platforms.
+These steps are for Windows only but you can adapt to another platform. You’ll just need to copy over the files installed by Steam to your platform of choice after step 1. Alternatively use the [DaggerfallGameFiles](https://github.com/Interkarma/daggerfall-unity/wiki/Installing-Daggerfall-Unity-(Windows,-Linux,-Mac)) method for a curated copy of game files compatible on all platforms.
 
 # Step 1 – Install Daggerfall with Steam
 
