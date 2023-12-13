@@ -165,6 +165,60 @@ This changes the colour and scale of the first paragraph. Like other formatting,
 
 ![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/5abfc618-ca79-4565-9fef-6223fb6e0e90)
 
+## Biography Text
 
+Biography text can be edited directly in _StreamingAssets/BIOGs_. In below example, one of the questions and answers in **BIOG00T0.txt** (e.g. Mage class) have been translated.
 
-_Under construction - see blog page [Translating Daggerfall Unity](https://www.dfworkshop.net/translating-daggerfall-unity/) while this is being written._
+_Note: It is very important not to translate the non-text parts or formatting of this file. Incorrect changes can crash the game or cause other problems._
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/e48e7673-31a3-4b5c-9f9e-e44ac32a08f3)
+
+This will display in-game like below.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/38190813-7d3f-43fc-a70f-03e0c64d25c8)
+
+# Faction Text
+
+Edit the canonical name of factions and NPCs using the **Internal_Factions.csv** file in _StreamingAssets/Text_.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/dde9b4c8-b088-4458-abf0-2f89b986fad2)
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/0556bd83-91f8-4d6a-a446-c16229d7a0dd)
+
+# Menus
+
+Menu text can be edited directly in _StreamingAssets/Text_. These are special CSV data files, but still in the format _key, value_. As fonts are loaded earlier than mods, it’s now possible to translate menu text. An example below.
+
+_Note: The key is not changed, only the text value._
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/cd76bf2b-4c14-4bce-9a3f-aa68b2af1334)
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/12c94365-d382-4a64-a4d2-c8ed6daac986)
+
+# Images, Sounds, and More
+
+It’s also possible to translate menu image, sounds, and more using loose files in StreamingAssets. This is beyond the scope of this article. See [Daggerfall Unity Modding System](https://www.dfworkshop.net/projects/daggerfall-unity/modding/) as a starting point.
+
+# Distributing Translations
+
+As translations are just a collection of loose files spread throughout StreamingAssets, they can be distributed as a zip file. After testing, bundle all your changed text files into a single .zip archive with correct paths and release.
+
+The end user then needs only unzip whole archive into StreamingAssets while keeping paths so everything goes into the correct folder.
+
+Please consider the source text files can change over time. It will become necessary to maintain your translation mod to ensure it remains compatible with new versions of Daggerfall Unity.
+
+# Get Help
+
+A few teams have been through the process of translating Daggerfall Unity now, and you can learn from their work. Daneel53 from the French translation has kindly posted an augmented tutorial that covers their process in great detail.
+
+https://forums.dfworkshop.net/viewtopic.php?p=66738#p66738
+
+The Translation area of the forums is also a great place to ask for help from the international community.
+
+# Conclusion
+
+As of Daggerfall Unity 0.15, its now possible to translate the game using simple font and text files distributed as a .zip archive. It’s no longer necessary to use Unity Editor or package a .dfmod. Simply edit the required text files and distribute in a .zip archive.
+
+Almost the entire game can be translated at time of writing, with some limitations. Notably, it’s not yet possible to translate random name banks and faction names require a new game to take effect. Also, editing some files incorrectly can break the game if file edited incorrectly. These limitations will hopefully be improved in future releases.
+
+I hope this article proves useful to Daggerfall Unity players around the world. Best of luck to everyone working on translations!
