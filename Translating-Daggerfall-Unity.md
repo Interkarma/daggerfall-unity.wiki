@@ -76,4 +76,95 @@ That’s the most technical aspect of writing translations out of the way. As a 
 
 Now that you know how to add fonts and translate text, the following pages will individually cover the major game systems where text is found.
 
+# Building Names
+
+_Note: It is now possible to override the building name generation using a **FormulaHelper.GenerateBuildingName()** override. This override will need to be written in C# and distributed in a .dfmod along with your other translations, but allows for custom generation rules suiting any language._
+
+Building names are composed using Part A and Part B components found in Internal_Strings starting from row 901. See [this article](https://www.dfworkshop.net/building-names/) for a more detailed explanation of how Daggerfall creates building names from a seed.
+
+This text is exposed as-is. You’ll need to translate building name parts so these makes sense to your language’s grammar rules. Example below in pseudo localization.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/a8df1a87-3bf4-41f3-8b72-aa715d07fd55)
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/becdd0c8-5c08-4314-8458-70380fbf3704)
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/af90246d-6652-4cc9-9075-a5334f617eb9)
+
+# Locations
+
+Unlike building names, location names are not procedurally generated from seed. These are simply string literals in MAPS.BSA inside Daggerfall’s game data. This data is a combination of bespoke names and many randomly generated names created at development.
+
+This text is exposed as-is in Internal_Locations. You can use whatever process works best for your language to translate location names. Connecting your spreadsheet to a translation API might help you bulk translate the names, followed by hand-tuning as necessary.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/621b4459-f610-4358-8bc5-346abb4c0e5a)
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/ffb90886-23d1-4bf7-a1e1-b1151fb3493b)
+
+# Quests
+
+Quests use a text-based file format with QRC (text) and QBN (logic) parts. To translate quests, copy files from _StreamingAssets/Quests_ into _StreamingAssets/Text/Quests_ folder and append **-LOC** to filename.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/6cf18918-5c37-4b62-bb30-2851053f9d24)
+
+Then open text file and translate strings in QRC section. Be careful not to change any markup or data strings. Examples of these kinds of string in quests are **<-->** (separator for alternate/random text blocks), **<ce>** (center format token), **Message: 1031** (starts message data), **%pcn** (a macro).
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/d3a078b9-30d0-4ac4-b12f-d80b5cd486d4)
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/2656d23f-0e48-42ee-9b0e-3df1caa61089)
+
+_Tip: You can delete the whole QBN: section from translated quest files to save space. This is never read from translated quest files. The logic part of quests is always read from the source quests location in StreamingAssets/Quests._
+
+# Books
+
+In Daggerfall Unity versions prior to 0.15, books were converted at runtime from classic BOK*.txt format. This has drawbacks such as books containing formatting errors and not supporting Unicode characters.
+
+From version 0.15 and later, books are included in the _StreamingAssets/Text/Books_ folder using a new text format compatible with localization system. This enables Unicode characters for books and opens fixes to book spelling, grammar, and formatting via open source pull requests.
+
+To edit a book, locate the book file in _StreamingAssets/Text/Books_ and translate the contents. As covered earlier, don’t translate any markup content such as **[/font]** or **[/center]**.
+
+Below is a the beginning of The Faerie (BOK00006-LOC.txt). The file names are the same as classic, except with -LOC appended. Internally these files are in a new format.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/5258aff4-1a48-483e-9146-daeea5d14902)
+
+The tags at start of book file contain data about that book. Some of this data is visible in-game e.g. **Title:**. Some tags control how book is released e.g. **WhenVarSet:** prevents book from being available until after a global variable is raised. Don’t translate the tags themselves or any non-text values (e.g. numbers, True/False). Translating text values like the title is OK.
+
+To translate, edit the book contents as we did earlier then save file and restart game. Following is an example pseudo translation of above.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/1d4f609f-d223-4539-8bdd-793ab67d038b)
+
+The translated book now displays in game as below. Title, author, tooltips, and content are all translated.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/a1bf381b-3417-4610-b9a8-a26610355a30)
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/3aa38237-b9f9-4c5b-b763-e139a2ef9315)
+
+_Note: The default title font is missing some characters that display as a ? instead. This is because the title font does not contain a matching Unicode character for these glyphs. Replacing the title font with one containing these Unicodes will correct problem._
+
+## Book Images
+
+Books files can also reference images placed in _StreamingAssets/Text/Books/BookImages_ folder. In this example, an image is saved into this folder as **test1.jpg**.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/c4f601aa-b22d-4225-a68f-2069bed1afc6)
+
+It is then added to book directly below title using the **[/image={filename}]** markup like so.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/7f7870bf-1842-40cc-a04b-ee353d251e9f)
+
+The added image displays in-game when player opens book.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/19a0d838-7c37-49e9-9665-e4e27d068324)
+
+_Note: Book images are always scaled and centred on their own line. At time of writing, there’s a bug where book image is not properly clipped to scroll area._
+
+## Book Scaling and Colours
+
+It’s also possible to adjust book scaling and colours using the [/color={RGBHex}] and [/scale={value}] markup like so.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/4bfcf482-2f35-41f1-b22f-636b8d6ab47d)
+
+This changes the colour and scale of the first paragraph. Like other formatting, colour and scale reset at every newline. The untranslated portion of book follows the first paragraph.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/5abfc618-ca79-4565-9fef-6223fb6e0e90)
+
+
+
 _Under construction - see blog page [Translating Daggerfall Unity](https://www.dfworkshop.net/translating-daggerfall-unity/) while this is being written._
