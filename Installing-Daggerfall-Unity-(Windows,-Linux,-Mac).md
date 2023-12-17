@@ -12,15 +12,15 @@ _Tip: Always unzip each new version of into a clean new folder, never on top of 
 
 Run Daggerfall Unity by double-clicking the executable you unzipped in step 1.
 
-![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/cb89ac2d-c43d-4ba6-a893-38fcedb694b0)
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/34bda09b-364d-43c4-a5a2-b4ca2473ee93)
 
 The first time you run the game, you'll need to direct Daggerfall Unity to the game files you unzipped in step 1, for example _C:\Games\Daggerfall_. Provided everything was unzipped OK, the launcher window will turn green like below.
 
-![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/2b880082-80f2-47bb-b065-746dac25e6fd)
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/7e4fdbd5-0c1d-4e5e-91ee-27dd4e46821e)
 
 Click **OK** and continue to set your resolution.
 
-![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/f62cb9d2-d9ee-4d3f-b2a1-aaae9198a563)
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/1502c7cb-11ac-4935-bd62-6414d0fcb9f2)
 
 _Tip: Always set resolution to match your display's native resolution, or at least the same aspect ratio. For example, you can use 1920x1080 on a UHD monitor._
 
@@ -28,7 +28,7 @@ Click **Test** then **OK** once you’re happy with resolution setting.
 
 Congratulations! You’re now ready to play Daggerfall Unity.
 
-![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/0ca57684-8f28-44b0-b6c8-5f23ce5f9b8f)
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/f2cb9c6c-c68e-4222-97cf-6c625db9d270)
 
 # Step 3 – Find Some Mods
 
