@@ -121,9 +121,17 @@ https://forums.dfworkshop.net/viewtopic.php?p=27552#p27552
 
 Once you've found _KeyBinds.txt_, delete it and restart Daggerfall Unity. A clean new _KeyBinds.txt_ file will be created on next start. You can also keep a backup of the file if you want.
 
+## Gesture Attacks Not Working
+
+If you have trouble with gesture attacks (click and drag mouse) you might need to decrease mouse movement threshold for weapon gestures. On the launcher click **Advanced** > **Gameplay** to access the following screen. Then click the number to right of **WeaponAttackThreshold** and type in a lower value. The minimum is _0.001_, and the default is _0.005_.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/e5af2e72-c83c-478c-b1e1-5be6d26da962)
+
+Note that too low of threshold value will make it more likely that the wrong gesture will be triggered. For example, if you are dragging mouse forwards to trigger a thrust attack, any slight diagonal movement might trigger a slash attack instead. Adjust the **WeaponAttackThreshold** in small increments up and down until you find the right balance.
+
 ### Get Some Help
 
 If you're still stuck, try reaching out to the wider community on the Lysandus' Tomb Discord or Daggerfall Workshop Forums.
 
 * [Lysandus' Tomb Discord](https://discord.gg/YS8zvwJS)
-* [Workshop Forums](http://forums.dfworkshop.net/) - Join the forum community
+* [Workshop Forums](http://forums.dfworkshop.net/)
