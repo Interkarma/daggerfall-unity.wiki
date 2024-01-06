@@ -137,6 +137,19 @@ Note that too low of threshold value will make it more likely that the wrong ges
 
 If you find gesture attacks to be no fun, try setting **Weapon Swing Mode** to **Click** or **Hold** from launcher as shown in Step 1a above.
 
+### Can't Hit Anything
+
+This isn't technically a problem related to controls, but still worth covering quickly for new players. If you find that you can't hit anything with your attacks, here are some general tips that might help.
+
+* **Centre crosshair on enemy at close range:** Make sure your crosshair is centred on enemy and you are within range for melee attacks.
+* **Daggerfall attacks are based on dice rolls:** Every time you attack an enemy, a random dice roll happens in the background to determine if you hit or miss. Every attack has a chance to miss and get blocked by enemy.
+* **Use the right weapon for your skills:** When creating a character, your class should have a weapon skill in at least one type of melee weapon. Be sure to use the right weapon for your skills. If your class is skilled in Blunt weapons, they probably won't hit very often with Long Blade weapons.
+* **Weapon material contributes the most to hit:** When rolling dice to hit, Daggerfall factors in several different variables to the hit formula. The variable which contributes most to hit is weapon material. Iron weapons have a penalty to hit and higher material grades give bonuses. Tip: When answering background questions during character creation, keep an eye out for the fabled **Ebony Dagger** and always take this when offered. Even if you aren't skilled in Short Blade weapons, the Ebony hit and damage bonuses will make starting out much easier.
+
+Daggerfall can be a challenging game for new players. Search out some information to help get started, like the Daggerfall Unity Bible on UESP below.
+
+https://en.uesp.net/wiki/Daggerfall_Mod:Daggerfall_Unity/Bible
+
 ### Get Some Help
 
 If you're still stuck, try reaching out to the wider community on the Lysandus' Tomb Discord or Daggerfall Workshop Forums.
