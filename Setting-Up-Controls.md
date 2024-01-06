@@ -135,6 +135,8 @@ If you prefer to use classic gesture attacks (click and drag mouse) and have tro
 
 Note that too low of threshold value will make it more likely that the wrong gesture will be triggered. For example, if you are dragging mouse forwards to trigger a thrust attack, any slight diagonal movement might trigger a slash attack instead. Adjust the **WeaponAttackThreshold** in small increments up and down until you find the right balance.
 
+If you find gesture attacks to be no fun, try setting **Weapon Swing Mode** to **Click** or **Hold** from launcher as shown in Step 1a above.
+
 ### Get Some Help
 
 If you're still stuck, try reaching out to the wider community on the Lysandus' Tomb Discord or Daggerfall Workshop Forums.
