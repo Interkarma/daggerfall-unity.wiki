@@ -121,9 +121,15 @@ https://forums.dfworkshop.net/viewtopic.php?p=27552#p27552
 
 Once you've found _KeyBinds.txt_, delete it and restart Daggerfall Unity. A clean new _KeyBinds.txt_ file will be created on next start. You can also keep a backup of the file if you want.
 
-### Gesture Attacks Not Working
+### Can't Attack / Gesture Attacks Not Working
 
-If you have trouble with gesture attacks (click and drag mouse) you might need to decrease mouse movement threshold for weapon gestures. On the launcher click **Advanced** > **Gameplay** to access the following screen. Then click the number to right of **WeaponAttackThreshold** and type in a lower value. The minimum is _0.001_, and the default is _0.005_.
+First make sure you have your weapon unsheathed. This is the **Ready Weapon** action binding in the _Controls UI_ screenshots above. By default this is the **Z** key.
+
+When your weapon is ready to attack, it will be visible like in the screenshot below. If you have Click or Hold attacks enabled, all you need to do now is click or hold the attack button to trigger attacks.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/ff0a9eb9-5447-46e8-99c9-3b1783125040)
+
+If you prefer to use classic gesture attacks (click and drag mouse) and have trouble initiating, you might need to decrease mouse movement threshold for weapon gestures. On the launcher click **Advanced** > **Gameplay** to access the following screen. Then click the number to right of **WeaponAttackThreshold** and type in a lower value. The minimum is _0.001_, and the default is _0.005_.
 
 ![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/e5af2e72-c83c-478c-b1e1-5be6d26da962)
 
