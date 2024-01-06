@@ -16,9 +16,9 @@ If you plan to play with a controller, you should enable click attacks. On launc
 
 To quickly summarise each mode:
 
-* **Vanilla** - this is the standard Daggerfall gesture attack mode where you must hold down the right-mouse button (attack key) and drag the mouse in one direction to initiate an attack.
-* **Click** - every click of the attack key will trigger a random attack.
-* **Hold** - hold down the attack key to repeatedly trigger a random attack.
+* **Vanilla** - this is the standard Daggerfall gesture attack mode where you must hold down the right-mouse button (attack binding) and drag the mouse in some direction to initiate an attack.
+* **Click** - every click of the attack button will trigger a random attack.
+* **Hold** - hold down the attack button to repeatedly trigger a random attack.
 
 ### Step 2 - Open Controls UI
 
