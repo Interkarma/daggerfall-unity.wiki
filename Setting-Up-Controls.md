@@ -8,6 +8,18 @@ On launcher screen check the **Enable Controller** option. This is enabled by de
 
 ![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/c2e77797-6f58-4a97-808f-5e99a8ad7e06)
 
+### Step 1a - Optionally Enable Click To Attack
+
+If you plan to play with a controller, you should enable click attacks. On launcher set the **Weapon Swing Mode** to **Click** or **Hold** as shown below.
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/10426244/fdccc27d-756c-4400-a1f9-8d2262dfc3c6)
+
+To quickly summarise each mode:
+
+* **Vanilla** - this is the standard Daggerfall gesture attack mode where you must hold down the right-mouse button (attack key) and drag the mouse in one direction to initiate an attack.
+* **Click** - every click of the attack key will trigger a random attack.
+* **Hold** - hold down the attack key to repeatedly trigger a random attack.
+
 ### Step 2 - Open Controls UI
 
 Start a game and press the **Escape** key to open pause menu. Then click **Controls** button.
