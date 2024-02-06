@@ -4,7 +4,7 @@ This is the recommended way to install Daggerfall Unity for Windows, Linux, and 
 
 Download [DaggerfallGameFiles.zip](https://drive.google.com/uc?export=download&id=0B0i8ZocaUWLGWHc1WlF3dHNUNTQ) (external Google Drive link). Unzip this somewhere like _C:\Games\Daggerfall_ (or whenever is most appropriate on your platform).
 
-Download [Daggerfall Unity](https://github.com/Interkarma/daggerfall-unity/releases). Unzip this somewhere other than the game files, like _C:\Games\Daggerfall Unity\0.16.2_. If you aren't sure where the download links are, scroll down to bottom of release notes and look for the **Assets** foldout.
+Download [Daggerfall Unity](https://github.com/Interkarma/daggerfall-unity/releases). Unzip this somewhere other than the game files, like _C:\Games\Daggerfall Unity\1.0.0_. If you aren't sure where the download links are, scroll down to bottom of release notes and look for the **Assets** foldout.
 
 _Tip: Always unzip each new version of into a clean new folder, never on top of an old version._
 
