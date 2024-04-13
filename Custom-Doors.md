@@ -1,5 +1,7 @@
 # Adding CustomDoor components to custom models
 
+* Use gameobjects for multiple doors
+
 ## Unsupported uses for custom doors
 * Misc RMB models (RmbBlock.Misc3dObjectRecords) like graveyard blocks do, move the model into RmbBlock.RmbSubRecord.Exterior.Block3dObjectRecords.
 * Interior building models (RmbBlock.RmbSubRecord.Interior.Block3dObjectRecords), use existing model pieces with a door.
