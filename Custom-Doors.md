@@ -1,5 +1,17 @@
 # Adding CustomDoor components to custom models
 
+## External Doors
+
+These are doors that allow transition to building or dungeon interiors from a RMB exterior.
+
+### Custom Model Doors
+
+
+
+### Original copy mechanism
+
+If replacing a standard DF model with a new or modified model (i.e. using the classic model id) then the original copy mechanism can be used, it's kept for backwards compatibility.
+
 * Use gameobjects for multiple doors
 
 ## Unsupported uses for custom doors
