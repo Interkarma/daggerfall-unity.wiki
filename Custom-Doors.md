@@ -18,6 +18,12 @@ You can only manipulate each face with this unity tool, so I've found it best to
 
 Adding more than one door to the prefab requires that a BoxCollider is added to a child GameObject. To do this right click on the model GameObject in the prefab hierarchy and 'Create Empty' and rename it to "door2" for example. (you can call it whatever you want) Then select this and add a BoxCollider component in inspector and edit the bounds and position like before. Switch back to the model GameObject and add a new CustomDoor component and change the settings as required. Link this to the BoxCollider you just added using the name used. Repeat for any other doors you want.
 
+In this example the first door BoxCollider, door 0 in this case, is on the model GO 43760 and then 2nd (door1) and 3rd (door2) are in child GO's, but use whatever naming convention is best. (non-programmers usually start counting from 1 rather than 0 for instance)
+![image](https://github.com/Interkarma/daggerfall-unity/assets/2278830/48da8053-4eea-490b-8c24-1d2d00e8dc44)
+
+![image](https://github.com/Interkarma/daggerfall-unity/assets/2278830/94a1c29b-540d-4728-bbda-3cb3a7177788)
+
+
 ### Original copy mechanism
 
 If replacing a standard DF model with a new or modified model (i.e. using the classic model id) then the original copy mechanism can be used, as it's been kept for backwards compatibility. To do this, everything is the same as described above, but you set the StaticDoorCopied to the door index number that you want the CustomDoor to use the StaticDoor data of instead of calculating new data. This might be used if the custom doors are just moving a little, but generally this mechanism is only retained for backwards compatibility and in case someone finds it useful. In this case the nearest original door is used for exit positioning. Note that if all original doors on the model are disabled and all new CustomDoor components use the copy mechanism then the exit player positioning doesn't work since there's no door data, so be sure to define at least one CustomDoor that doesn't copy if disabling original doors.
