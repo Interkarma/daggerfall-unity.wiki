@@ -1,6 +1,8 @@
-**All content written by Kaedeus!** See https://forums.dfworkshop.net/viewtopic.php?p=27184#p27184 for their helpful post reproduced here.
+See https://forums.dfworkshop.net/viewtopic.php?p=27184#p27184 for Kaedius' helpful post I have reproduced here. This info enabled me to add the Archeologists Guild signs to that mod and I'm very grateful. I will note that these instructions assume that you've used the DF Modelling utility (https://www.dfworkshop.net/downloads/daggerfall-modelling/) to locate your model and save it along with textures.
 
- Learning blender was a massive pain at first, especially when it came to textures and basic controls. If you're willing to give it another shot, here's what I found out about scaling, rotation, textures/materials as relates to getting it imported nicely in Unity. It's not all that bad! If not, at least someone else may find this useful who is trying to work with models and DFU.
+**All following content written by Kaedius!**
+
+Learning blender was a massive pain at first, especially when it came to textures and basic controls. If you're willing to give it another shot, here's what I found out about scaling, rotation, textures/materials as relates to getting it imported nicely in Unity. It's not all that bad! If not, at least someone else may find this useful who is trying to work with models and DFU.
 
 # Things to do before getting started:
 
