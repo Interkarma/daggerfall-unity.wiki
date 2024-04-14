@@ -19,6 +19,7 @@ You can only manipulate each face with this unity tool, so I've found it best to
 Adding more than one door to the prefab requires that a BoxCollider is added to a child GameObject. To do this right click on the model GameObject in the prefab hierarchy and 'Create Empty' and rename it to "door2" for example. (you can call it whatever you want) Then select this and add a BoxCollider component in inspector and edit the bounds and position like before. Switch back to the model GameObject and add a new CustomDoor component and change the settings as required. Link this to the BoxCollider you just added using the name used. Repeat for any other doors you want.
 
 In this example the first door BoxCollider, door 0 in this case, is on the model GO 43760 and then 2nd (door1) and 3rd (door2) are in child GO's, but use whatever naming convention is best. (non-programmers usually start counting from 1 rather than 0 for instance)
+
 ![image](https://github.com/Interkarma/daggerfall-unity/assets/2278830/48da8053-4eea-490b-8c24-1d2d00e8dc44)
 
 ![image](https://github.com/Interkarma/daggerfall-unity/assets/2278830/94a1c29b-540d-4728-bbda-3cb3a7177788)
