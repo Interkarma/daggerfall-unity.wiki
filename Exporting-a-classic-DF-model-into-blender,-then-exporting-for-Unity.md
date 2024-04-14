@@ -4,7 +4,7 @@
 
 # Things to do before getting started:
 
-a. You will need the Unity Tools add-on found here: [url]https://forum.unity.com/threads/blender-unity-rotation-fix.181870/[/url]. Get the 265 and newer version and drop it in Blender Foundation\Blender\"VersionNumber"\scripts\addons. Start up Blender.
+a. You will need the Unity Tools add-on found here: https://forum.unity.com/threads/blender-unity-rotation-fix.181870/. Get the 265 and newer version and drop it in Blender Foundation\Blender\"VersionNumber"\scripts\addons. Start up Blender.
 
 b. Under File->User Preferences, click Add-ons on the top, and under categories on the left click Object. Find Object: Unity Tools on the right and click the box and click save user settings.
 
