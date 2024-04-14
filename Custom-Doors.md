@@ -6,7 +6,7 @@ These are doors that allow transition to building or dungeon interiors from a RM
 
 If using a custom model id then all doors will have to be defined using CustomDoor components as the classic doors won't be available.
 
-However, if your model is replacing a standard DF model with a new or modified model (i.e. using the classic model id and therefore affecting all blocks the model is used in) then you can check DisableClassicDoors on the CustomDoor component to disable the original doors. Note that checking this on any of the CustomDoor components in your prefab will disable all original doors on the model. For this use case you can also utilise the copy door mechanism detailed below if desired.
+However, if your model is replacing a standard DF model with a new or modified model (i.e. using the classic model id and therefore affecting all blocks the model is used in) then you can check DisableClassicDoors on the CustomDoor component to disable the original models' doors. Note that checking this on any of the CustomDoor components in your prefab will disable all original doors on the model. For this use case you can also utilise the copy door mechanism detailed below if desired.
 
 Remember to put a start marker flat near the external door in the interior, which should also be near the corresponding internal door. (WDE Billboards->Markers 'Marker : Enter') The player will be placed at the nearest start marker when entering. When exiting, the nearest external door to the internal door used is selected and the player placed in front of it. (check 'Show Editor Flats' on StartGameBehaviour to show markers so you can see where they are)
 
