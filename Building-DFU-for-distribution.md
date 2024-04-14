@@ -25,9 +25,9 @@ These 5 steps need to be repeated for each platform, in this order.
 
 The output destination changes depending on the platform. Unity handles all three platforms differently for some reason.
 
-Windows: An output folder needs to be specified. Usually something like Build/Win32 or Build/Win64
-Linux: An output executable name needs to be specified, and the other files will be in the containing folder. Usually Build/Linux/DaggerfallUnity.x86_64
-OSX: An output folder needs to be specified, and its name has to be DaggerfallUnity.app. Usually Build/DaggerfallUnity.app
+- Windows: An output folder needs to be specified. Usually something like Build/Win32 or Build/Win64
+- Linux: An output executable name needs to be specified, and the other files will be in the containing folder. Usually Build/Linux/DaggerfallUnity.x86_64
+- OSX: An output folder needs to be specified, and its name has to be DaggerfallUnity.app. Usually Build/DaggerfallUnity.app
 
 # Packaging
 
