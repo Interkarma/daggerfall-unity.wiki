@@ -4,7 +4,9 @@
 
 These are doors that allow transition to building or dungeon interiors from a RMB exterior. The model can be a replacement of a classic DF model id or a completely new custom model and should be imported into unity editor then placed into a prefab named with the model id you're using. The model file can be named whatever you want and doesn't need adding to the files list in mod builder. Same goes for model textures, but they still need to be a textures folder even for unchanged classic models since the prefab is referencing the png's. Using this model id in any RMB model data files will then use this prefab.
 
-If your model is replacing a standard DF model with a new or modified model (i.e. using the classic model id and therefore affecting all blocks the model is used in) then you can check DisableClassicDoors on the CustomDoor component to disable the original doors. Note that checking this on any of the CustomDoor components in your prefab will disable all original doors on the model. For this use case you can also utilise the copy door mechanism detailed below if desired.
+If using a custom model id then all doors will have to be defined using CustomDoor components as the classic doors won't be available.
+
+However, if your model is replacing a standard DF model with a new or modified model (i.e. using the classic model id and therefore affecting all blocks the model is used in) then you can check DisableClassicDoors on the CustomDoor component to disable the original doors. Note that checking this on any of the CustomDoor components in your prefab will disable all original doors on the model. For this use case you can also utilise the copy door mechanism detailed below if desired.
 
 Remember to put a start marker flat near the external door in the interior, which should also be near the corresponding internal door. (WDE Billboards->Markers 'Marker : Enter') The player will be placed at the nearest start marker when entering. When exiting, the nearest external door to the internal door used is selected and the player placed in front of it. (check 'Show Editor Flats' on StartGameBehaviour to show markers so you can see where they are)
 
@@ -32,7 +34,7 @@ In this example the first door BoxCollider, door 0 in this case, is on the model
 If replacing a standard DF model with a new or modified model (i.e. using the classic model id) then the original copy mechanism can be used, as it's been kept for backwards compatibility. To do this, everything is the same as described above, but you set the StaticDoorCopied to the door index number that you want the CustomDoor to use the StaticDoor data of instead of calculating new data. This might be used if the custom doors are just moving a little, but generally this mechanism is only retained for backwards compatibility and in case someone finds it useful. In this case the nearest original door is used for exit positioning. Note that if all original doors on the model are disabled and all new CustomDoor components use the copy mechanism then the exit player positioning doesn't work since there's no door data, so be sure to define at least one CustomDoor that doesn't copy if disabling original doors.
 
 
-## Internal Doors (Building ineriors)
+## Internal Doors (Building interiors)
 
 Internal custom doors work in the same way for building interiors. You can either use existing classic model pieces which have doors defined as shown in the WDE below. The flat single faces ('Single Exit - blah') can be pasted over any wall, assuming textures match. Alternatively you can define custom doors on an interior model prefab in the same way as for external doors. Either way remember to add a start marker.
 
