@@ -39,15 +39,15 @@ zip_win_builds.bat
 
 rename ".\Build\Win32\Daggerfall Unity_Data" "DaggerfallUnity_Data"
 rename ".\Build\Win32\Daggerfall Unity.exe" "DaggerfallUnity.exe"
-del ".\Build\dfu_win_32bit-%1.zip"
-7z a -tzip ".\Build\dfu_win_32bit-%1.zip" ".\Build\Win32\*"
+del ".\Build\dfu_windows_32bit-%1.zip"
+7z a -tzip ".\Build\dfu_windows_32bit-%1.zip" ".\Build\Win32\*"
 rename ".\Build\Win32\DaggerfallUnity_Data" "Daggerfall Unity_Data"
 rename ".\Build\Win32\DaggerfallUnity.exe" "Daggerfall Unity.exe"
 
 rename ".\Build\Win64\Daggerfall Unity_Data" "DaggerfallUnity_Data"
 rename ".\Build\Win64\Daggerfall Unity.exe" "DaggerfallUnity.exe"
-del ".\Build\dfu_win_64bit-%1.zip"
-7z a -tzip ".\Build\dfu_win_64bit-%1.zip" ".\Build\Win64\*"
+del ".\Build\dfu_windows_64bit-%1.zip"
+7z a -tzip ".\Build\dfu_windows_64bit-%1.zip" ".\Build\Win64\*"
 rename ".\Build\Win64\DaggerfallUnity_Data" "Daggerfall Unity_Data"
 rename ".\Build\Win64\DaggerfallUnity.exe" "Daggerfall Unity.exe"
 ```
