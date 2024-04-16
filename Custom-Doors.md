@@ -1,5 +1,9 @@
 # Adding CustomDoor components to custom models
 
+## Currently unsupported uses of custom doors
+* Misc RMB models (RmbBlock.Misc3dObjectRecords) like graveyard blocks use for the entrance building for some reason. Solution is to move the model data into RmbBlock.RmbSubRecord.Exterior.Block3dObjectRecords using RMB override.
+* Interior dungeon models (RdbObjects), use the "Entrance/Exit - Standalone" model in the WDE Dung. Parts list (model id 70300)
+
 ## External Doors
 
 These are doors that allow transition to building or dungeon interiors from a RMB exterior. The model can be a replacement of a classic DF model id or a completely new custom model and should be imported into unity editor then placed into a prefab named with the model id you're using. The model file can be named whatever you want and doesn't need adding to the files list in mod builder. Same goes for model textures, but they still need to be a textures folder even for unchanged classic models since the prefab is referencing the png's. Using this model id in any RMB model data files will then use this prefab.
@@ -40,10 +44,15 @@ Internal custom doors work in the same way for building interiors. You can eithe
 
 ![image](https://github.com/Interkarma/daggerfall-unity/assets/2278830/0a16a49a-8a97-48f8-a0ef-28de3651912c)
 
+## Notes & Hints
 
-## Currently unsupported uses of custom doors
-* Misc RMB models (RmbBlock.Misc3dObjectRecords) like graveyard blocks use for the entrance building for some reason. Solution is to move the model data into RmbBlock.RmbSubRecord.Exterior.Block3dObjectRecords using RMB override.
-* Interior dungeon models (RdbObjects), use the "Entrance/Exit - Standalone" model in the WDE Dung. Parts list (model id 70300)
+* First model in RmbSubRecord is used for hit registration for the building so it should be the main / largest model with the doors. Other models can have doors, but they need to be in the bounding box used for building hit registration. (1% larger than model size) 
 
-## Notes
-* First model in RmbSubRecord is used for hit registration for the building so it should be the main / largest model with the doors. Other models can have doors, but they need to be in the bounding box used for building hit registration. (1% larger than model size)  [I think, needs confirming]
+* Pausing the game and switching to Unity Scene view can be used to see the door surfaces the game has registered. Find the model and select it. (I usually go to the location in game and click on PlayerAdvanced to center the view there, pan and select the model) Then if you select the parent block object, or interior, then if gizmos are on you will see the defined static doors the game knows about as you can see in this example. Green lines are the custom door box colliders you added to the prefab and the blue surface, with direction line, is where the game thinks the door is.
+![image](https://github.com/Interkarma/daggerfall-unity/assets/2278830/aa2cbcfb-072a-4a08-a7e1-e08719573529)
+
+* For any angled doors not facing a cardinal direction, use the box collider as a topdown diamond with the corners intersecting the sides of the door like shown below. The smallest X or Z size will be the direction player is placed when exiting, thankfully this placement to the side isn't that noticable.
+![image](https://github.com/Interkarma/daggerfall-unity/assets/2278830/78c4f6ee-0d61-4ccf-81b5-35a565e09246)
+
+* For Y facing (trap-)doors I recommend using a cube shape with the Y size slightly smaller, as shown here for an untextured 'trapdoor'.
+![image](https://github.com/Interkarma/daggerfall-unity/assets/2278830/16fb4570-7907-422b-ab55-b6e039d71aa5)
