@@ -14,7 +14,7 @@ Importing classic saves have the following limitations:
 
 ### Restarting Main Quest
 
-At this time, the main quest is not restarted automatically when importing a classic save. if you would like to restart the main quest, you can do so by opening the console with ` key (backspace/tilde key) then entering the below. Press enter after each line.
+At this time, the main quest is not restarted automatically when importing a classic save. if you would like to restart the main quest, you can do so by opening the console with ` key (backquote/tilde key) then entering the below. Press enter after each line.
 
     startquest s0000999
     startquest s0000977
