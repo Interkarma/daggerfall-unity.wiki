@@ -79,6 +79,8 @@ popd
 cp /tmp/dfu/dfu_mac_universal-$1.zip Build
 ```
 
+TODO: Consider adding `xattr -d com.apple.quarantine DaggerfallUnity.app` to `zip_unix_builds.sh`, probably before the mac `zip`
+
 Open any WSL console in the base DFU folder, and run as `./zip_unix_builds.bat v1.1`. The script expects OSX and Linux builds under Build/DaggerfallUnity.app and Build/Linux, and will produce dfu_mac_universal-v1.1.zip and dfu_linux_64bit-v1.1.zip under Build.
 
 This requires `zip` being installed in your WSL setup.
